@@ -1,0 +1,127 @@
+:root {
+    color-scheme: light;
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;
+    color: #24352c;
+    background: #e8ede0;
+    font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 220px; padding-bottom: max(18px, env(safe-area-inset-bottom)); }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+button:focus-visible, summary:focus-visible, input:focus-visible {
+    outline: 2px solid #5441a9;
+    outline-offset: 2px;
+}
+.masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px max(18px, env(safe-area-inset-right)) 12px max(18px, env(safe-area-inset-left));
+    border-bottom: 1px solid #d2dac9;
+    background: #f0f3e9;
+}
+.identity { display: flex; align-items: center; gap: 9px; }
+.brand-mark {
+    display: inline-grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    background: #2b493b;
+    color: #fff0a6;
+    font-size: 18px;
+}
+.prototype { font-size: 13px; color: #49624f; white-space: nowrap; }
+.studio {
+    display: grid;
+    justify-items: center;
+    gap: 12px;
+    padding: 16px 6px 0;
+    background: radial-gradient(ellipse at top, #f5f6e9, #e8ede0 65%);
+}
+.bezel {
+    padding: 6px;
+    border-radius: 15px;
+    border: 2px solid #29362d;
+    background: #414b42;
+    box-shadow: 0 10px 26px #30433226, inset 0 0 0 1px #657264;
+}
+.viewport { width: 172px; height: 320px; overflow: hidden; border-radius: 7px; }
+.screen {
+    width: 172px;
+    height: 320px;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    transform-origin: 0 0;
+    color: #223a29;
+    background: #f5efd5;
+}
+#garden { position: absolute; inset: 0; width: 172px; height: 320px; image-rendering: pixelated; z-index: -1; }
+.content { position: absolute; inset: 0; }
+.banner {
+    position: absolute;
+    inset: 6px 7px auto;
+    min-height: 26px;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 3px;
+    background: #fff4d2;
+    border: 1px solid #55714c;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 700;
+}
+.panel {
+    position: absolute;
+    inset: auto 0 0;
+    min-height: 126px;
+    padding: 7px;
+    border-top: 1px solid #8e9f64;
+    background: #fffae4;
+    display: grid;
+    gap: 5px;
+    align-content: end;
+}
+.panel.page { inset: 40px 6px 6px; align-content: start; border: 1px solid #879474; border-radius: 5px; }
+.panel h1, .panel p { margin: 0; overflow-wrap: anywhere; }
+.panel h1 { font-size: 17px; line-height: 1.24; }
+.panel p { font-size: 12px; line-height: 1.45; }
+.message { min-height: 17px; }
+.controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+.controls button, .panel > button {
+    min-height: 32px;
+    border: 1px solid #83a47c;
+    border-radius: 4px;
+    background: #dfebc8;
+    padding: 3px 0;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.12;
+}
+.controls .primary, .panel > .primary { background: #315d43; color: #fffbea; border-color: #315d43; }
+.controls button:active, .panel > button:active { filter: brightness(.87); }
+.controls .wide { grid-column: 1 / -1; }
+.controls .compact { font-size: 12px; }
+.panel .note { font-size: 11px; color: #555a47; }
+.panel .letter-body { font-size: 19px; line-height: 1.65; white-space: pre-line; padding: 4px; }
+.panel .list {
+    max-height: 156px;
+    overflow-y: auto;
+    align-content: start;
+    padding: 2px;
+}
+.panel .list button { min-height: 31px; overflow-wrap: anywhere; }
+.choice { display: grid; gap: 3px; justify-items: center; }
+.choice span { font-size: 11px; font-weight: 600; }
+.choice b { font-size: 17px; }
+.choice i { display: inline-block; width: 14px; height: 14px; border: 1px solid #45563c; border-radius: 2px; }
+.panel input { width: 100%; font-size: 16px; padding: 4px; border: 1px solid #526746; border-radius: 4px; background: #fffdf5; }
+.panel .home { color: #405646; border-color: #b5c1a3; background: #f1f2df; font-size: 12px; }
+.panel .board button { font-size: 20px; min-height: 52px; background: #f8edbc; border-color: #a89c67; }
+.service { width: min(100%, 360px); }
+.notice { margin: 6px 0; font-size: 14px; color: #604e27; }

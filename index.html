@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="build-sha" content="847d16e1f37a22329f0559cda73a2898e35b6141">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#eef2e6">
+    <title>にわのこ | 試遊版</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.js"></script>
+</head>
+<body>
+    <header class="masthead">
+        <div class="identity">
+            <span class="brand-mark" aria-hidden="true">✿</span>
+            <strong>にわのこ</strong>
+        </div>
+        <span class="prototype">P0-WEB-04 <span aria-hidden="true">／</span> 試作</span>
+    </header>
+    <main class="studio">
+        <div class="bezel">
+            <div class="viewport" id="viewport">
+                <section id="screen" class="screen" aria-label="にわのこ ゲーム画面">
+                    <canvas id="garden" width="172" height="320" aria-hidden="true"></canvas>
+                    <div class="content" id="content">
+                        <p class="banner">よみこみちゅう</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <aside class="service">
+            <label><input id="pause-motion" type="checkbox"> 庭の動きを止める</label>
+            <p id="notice" class="notice" role="status"></p>
+            <p>入力とセーブはこのブラウザに保存されます。</p>
+            <p><a href="THIRD-PARTY-NOTICES.txt">ライセンス</a></p>
+        </aside>
+    </main>
+</body>
+</html>
